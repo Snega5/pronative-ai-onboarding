@@ -1,0 +1,19 @@
+# C# generated files
+**/bin/
+**/obj/
+
+# React generated files
+**/node_modules/
+**/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vs/
+.vscode/
+
+# Logs
+*.log
