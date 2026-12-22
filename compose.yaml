@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend
+    image: pronative-chat-api:v1
+    ports:
+      - "127.0.0.1:5117:8080"
+    env_file:
+      - ./backend/.env
+
+  frontend:
+    build: ./frontend
+    image: pronative-chat-frontend:v1
+    ports:
+      - "127.0.0.1:5173:5173"
+    depends_on:
+      - backend
